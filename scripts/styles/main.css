@@ -1,0 +1,143 @@
+
+ /* Reset some default styles* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+} */
+
+ /* Background */
+body {
+  background: linear-gradient(to right,#888787 , #888787);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+ /* Main container */
+.container {
+  width: 90%;
+  max-width: 900px;
+  background: #fff;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+ /* Title */
+#title {
+  text-align: center;
+  font-size: 2rem;
+  color: #9c0455;
+  margin-bottom: 20px;
+}
+
+/* Form */
+.from-box {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.from-box label {
+  font-weight: bold;
+  color: #333;
+}
+
+.from-box input,
+.from-box textarea,
+.from-box button {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: 0.3s ease;
+}
+
+/* Input focus effect */
+.from-box input:focus,
+.from-box textarea:focus {
+  border-color: #0383b6;
+  outline: none;
+  background: #fff7f3;
+}
+
+ /* Textarea */
+textarea {
+  resize: none;
+  height: 100px;
+}
+
+/*  Checkbox inline */
+.from-box input[type="checkbox"] {
+  width: auto;
+  margin-right: 5px;
+}
+
+/*  Button */
+.from-box button {
+  background: #026687;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.from-box button:hover {
+  background: #e64a19;
+}
+
+/*  Iframe section */
+.i-frame-box {
+  margin: 20px 0;
+  text-align: center;
+}
+
+.i-frame-box h2 {
+  margin-bottom: 10px;
+  color: #f36507;
+}
+
+.i-frame-box iframe {
+  border: 4px solid #2196f3;
+  border-radius: 10px;
+}
+
+/*  Media box */
+.media-box {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.media-box h2 {
+  color: #049019;
+  margin-bottom: 10px;
+}
+
+/*  Audio */
+audio {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+/*  Video */
+video {
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/*  Responsive */
+@media (max-width: 600px) {
+  #title {
+    font-size: 1.5rem;
+  }
+
+  iframe,
+  video {
+    width: 100%;
+  }
+}

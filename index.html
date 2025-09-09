@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+      <link rel="stylesheet" href="scripts/styles/main.css">
+</head>
+<body>
+      <!-- Background Image with z-index -->
+    <div class="backgroung"></div>
+
+     <!-- Main Container -->
+    <div class="container">
+      <h1 id="title">RESPONSIVE MULTIMEDA FROM PAGE</h1>
+   
+
+       <!-- Form -->
+    <Form id="userFrom" class="from-box">
+    <label>Name:</label>
+    <input type="text" id="name" name="name" requried>
+
+    <label>email:</label>
+    <input type="email" id="email" name="email" requried>
+
+
+    <label>Gender:</label>
+    <input type="checkbox" id="terms" name="gender" value="Male">Male
+    <input type="checkbox" id="terms" name="gender" value="Female">Female
+
+
+    <label>
+      <input type="checkbox" id="terms" requried>Accept the terms condition
+    </label>
+
+
+    <label>Message:</label>
+    <textarea id="message"></textarea>
+
+
+    <button type="submmit">submmit</button>
+  </Form>
+
+
+   <!-- i-frame -->
+  <div class="i-frame-box">
+  <h2>Embedded map</h2>
+  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.086731870573!2d-122.41941518468193!3d37.774929279759634!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80858064dfc72e4b%3A0x5c1f7e88c4e6b6db!2sSan%20Francisco%2C%20CA%2C%20USA!5e0!3m2!1sen!2sin!4v1693234567890!5m2!1sen!2sin" width="400" height="300"></iframe>
+  </div>
+
+ <!-- Audio & Video -->
+  <div class="media-box">
+    <h2>Audio</h2>
+    <audio id="audioplayer" controls>
+      <source src="ishq.html.mp3" type="audio/mpeg">
+      your browser does not support audio
+    </audio>
+ 
+
+  <h2>video</h2>
+  <video id="videoplayer" width="400"controls>
+    <source src="6266914-uhd_3840_2160_25fps.mp4" type="video/mp4">
+    your browser does not support video.
+  </video>
+  </div>
+  </div>
+
+
+   <script src="scripts/app.js"></script>
+</body>
+</html>
